@@ -1,0 +1,45 @@
+### GET request to example server
+GET https://examples.http-client.intellij.net/get
+    ?generated-in=IntelliJ IDEA
+
+###
+GET localhost:8090/coches
+
+###
+GET localhost:8090/coches/matricula/1234LMN
+
+###
+POST localhost:8090/coches
+Content-Type: application/json
+
+{
+  "matricula": "1234LMN",
+  "marca": "Seat",
+  "modelo": "Leon",
+  "precio": 15500,
+  "anio": 2021
+}
+
+###
+GET localhost:8090/coches/baratos/10000
+
+###
+GET localhost:8090/coches/buscarMarcaYAnio?marca=Porsche&anio=2026
+
+###
+PUT localhost:8090/coches/4582KTM
+Content-Type: application/json
+
+{
+  "matricula": "4582KTM",
+  "marca": "Dacia",
+  "modelo": "Sandero",
+  "precio": 8400,
+  "anio": 2019
+}
+
+###
+DELETE localhost:8090/coches/4582KTM
+
+###
+DELETE localhost:8090/coches
